@@ -1,0 +1,16 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-03",
+  "installateur": "https://github.com/orperparis/kddedit-mises-a-jour/releases/download/v1.1.0/KDDEdit-V1-Setup-1.1.0.exe",
+  "sha256": "95fa6c7fca99d9617636b3af835dc9ab1fce41797a82013c1c9fb3037ac940fc",
+  "taille": 169667327,
+  "notes": [
+    "Mises à jour automatiques : Aide ▸ Rechercher une mise à jour",
+    "Lecture des scans penchés plus fiable",
+    "Toutes les pages en images et tableau complet vers Excel (Fichier ▸ Convertir)",
+    "Vue 2 pages et défilement continu (Affichage ▸ Pages affichées)",
+    "Une seule fenêtre pour récupérer le travail après une fermeture inattendue",
+    "Fenêtres d'enregistrement ouvertes dans le dossier du document"
+  ],
+  "obligatoire": false
+}
