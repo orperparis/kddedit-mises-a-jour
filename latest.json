@@ -1,16 +1,25 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-03",
-  "installateur": "https://github.com/orperparis/kddedit-mises-a-jour/releases/download/v1.1.0/KDDEdit-V1-Setup-1.1.0.exe",
-  "sha256": "95fa6c7fca99d9617636b3af835dc9ab1fce41797a82013c1c9fb3037ac940fc",
-  "taille": 169667327,
+  "version": "1.2.0",
+  "date": "2026-12-06",
+  "installateur": "https://github.com/orperparis/kddedit-mises-a-jour/releases/download/v1.2.0/KDDEdit-V1-Setup-1.2.0.exe",
+  "sha256": "1c7a2939fd5cdd9f3550e87d29157a60f237fc6e29b8afc90519fb7ca2966c8b",
+  "taille": 130363528,
   "notes": [
-    "Mises à jour automatiques : Aide ▸ Rechercher une mise à jour",
-    "Lecture des scans penchés plus fiable",
-    "Toutes les pages en images et tableau complet vers Excel (Fichier ▸ Convertir)",
-    "Vue 2 pages et défilement continu (Affichage ▸ Pages affichées)",
-    "Une seule fenêtre pour récupérer le travail après une fermeture inattendue",
-    "Fenêtres d'enregistrement ouvertes dans le dossier du document"
+    "Nouveau nom : KDZ PDF, avec son nouveau logo",
+    "Nouvelle charte graphique : écran d'accueil avec accès direct (Ouvrir, Créer un PDF, Reconnaître le texte, Remplir et signer)",
+    "Outils avec leur nom sous l'icône, mise en forme sur une seconde rangée",
+    "Installateur aux couleurs de KDZ PDF",
+    "Comparer : l'original (document A, jamais modifié) à gauche, le document à modifier à droite, dans la même fenêtre (menu Les pages)",
+    "Le logiciel ne s'ouvre plus qu'une seule fois : un deuxième lancement ramène la fenêtre déjà ouverte",
+    "Modifier un texte est immédiat (plus d'attente au premier clic)",
+    "Échap valide la saisie au lieu de l'effacer ; Ctrl+Z annule",
+    "Nouvelle présentation : outils nommés (Sélectionner, OCR / Reconnaître, Annotation, Effacer…), zoom, Annuler / Rétablir et Rechercher sur la même rangée",
+    "Modification de texte : la police d'origine du document est réutilisée, ou complétée par la plus ressemblante",
+    "Installation et mises à jour plus sûres : un KDZ PDF resté ouvert ou figé est fermé automatiquement",
+    "Documents dont la police est incomplète (factures, courriers) : la police d'origine est réparée puis complétée, le titre garde son dessin",
+    "Validation d'un texte modifié en moins d'une seconde (sablier pendant la recherche de police)",
+    "La liste des polices affiche le vrai nom de la police d'origine du document",
+    "Interface au plus près de la charte : icônes au trait, recherche large, pastilles en bas de la fenêtre"
   ],
   "obligatoire": false
 }
