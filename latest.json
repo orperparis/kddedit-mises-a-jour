@@ -1,25 +1,14 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2026-12-06",
-  "installateur": "https://github.com/orperparis/kddedit-mises-a-jour/releases/download/v1.2.0/KDDEdit-V1-Setup-1.2.0.exe",
-  "sha256": "1c7a2939fd5cdd9f3550e87d29157a60f237fc6e29b8afc90519fb7ca2966c8b",
-  "taille": 130363528,
+  "installateur": "https://github.com/orperparis/kddedit-mises-a-jour/releases/download/v1.2.1/KDDEdit-V1-Setup-1.2.1.exe",
+  "sha256": "be496f5be90c63c5f12145e11c02f22e579a14faec923b75d465c2c25d32b3f5",
+  "taille": 130367422,
   "notes": [
-    "Nouveau nom : KDZ PDF, avec son nouveau logo",
-    "Nouvelle charte graphique : écran d'accueil avec accès direct (Ouvrir, Créer un PDF, Reconnaître le texte, Remplir et signer)",
-    "Outils avec leur nom sous l'icône, mise en forme sur une seconde rangée",
-    "Installateur aux couleurs de KDZ PDF",
-    "Comparer : l'original (document A, jamais modifié) à gauche, le document à modifier à droite, dans la même fenêtre (menu Les pages)",
-    "Le logiciel ne s'ouvre plus qu'une seule fois : un deuxième lancement ramène la fenêtre déjà ouverte",
-    "Modifier un texte est immédiat (plus d'attente au premier clic)",
-    "Échap valide la saisie au lieu de l'effacer ; Ctrl+Z annule",
-    "Nouvelle présentation : outils nommés (Sélectionner, OCR / Reconnaître, Annotation, Effacer…), zoom, Annuler / Rétablir et Rechercher sur la même rangée",
-    "Modification de texte : la police d'origine du document est réutilisée, ou complétée par la plus ressemblante",
-    "Installation et mises à jour plus sûres : un KDZ PDF resté ouvert ou figé est fermé automatiquement",
-    "Documents dont la police est incomplète (factures, courriers) : la police d'origine est réparée puis complétée, le titre garde son dessin",
-    "Validation d'un texte modifié en moins d'une seconde (sablier pendant la recherche de police)",
-    "La liste des polices affiche le vrai nom de la police d'origine du document",
-    "Interface au plus près de la charte : icônes au trait, recherche large, pastilles en bas de la fenêtre"
+    "Interligne : écartez ou resserrez les lignes d'un bloc sélectionné (liste « Interligne » de la barre de mise en forme)",
+    "Fenêtre étroite : le zoom, Annuler / Rétablir et la recherche passent sur une deuxième rangée au lieu de disparaître",
+    "Textes déplacés ou réespacés : la police d'origine garde son nom dans le document",
+    "Validation d'un texte modifié plus rapide (police préparée dès le clic sur le texte)"
   ],
   "obligatoire": false
 }
